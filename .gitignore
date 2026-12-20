@@ -3,3 +3,4 @@
 diff-series/video/frames/
 diff-series/video/audio/*.wav
 diff-series/video/clips/*.wav
+__pycache__/
