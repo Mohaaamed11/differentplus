@@ -1,0 +1,81 @@
+ديف | Diff — الحلقة ١ «بجيب مية» · البارت الأول — سكربت ElevenLabs v3 (Text to Dialogue)
+
+كل سطر: اسم المتكلم: [نبرة] النص. اختر الصوت المحدد لكل متكلم من جدول الأصوات.
+
+=== موقف ١ — الكورة (0:00–0:14) ===
+Narrator: [calm, warm] هذا ديف… [pause] ثاني ثانوي. [pause] وعنده حلم واحد بس.
+Sultan: [shouting] ديف! سدّدها!
+Diff: [shouting, excited] قووووول! [laughs]
+[SFX] kids playing street football on sand at sunset, ball kicks, distant shouting, light wind, Arabic neighborhood ambience
+
+=== موقف ٢ — العشا مع العائلة (0:14–0:34) ===
+Mother: [warm] يلا يا عيال… العشا برد.
+Diff: [excited] يبه! يمه! عندي خبر! [short pause] أنا هالسنة… بجيب مية بالقدرات!
+Lulu: [giggles] مية؟!
+Father: [calm, firm] الكلام سهل يا ديف… [pause] نبي نشوف فعل.
+Mother: [gently] الله يوفقك يا قلبي.
+Narrator: [thoughtful] بس المشكلة… [pause] ولا أحد حوله يعرف وش القدرات أصلاً. [pause] لا بالبيت… ولا بالمدرسة.
+[SFX] family dinner table, cutlery and plates clinking, soft indoor room tone, gentle chatter
+
+=== موقف ٣ — صدمة التيك توك (0:34–0:48) ===
+Creator: [upbeat, fast] قفلت ثلاث شهور… وجبت مية! وهذا جدولي كامل!
+Diff: [shocked, whispering] مية؟! [pause] كيييف؟… كيف أحد يسويها؟
+Narrator: [soft] ضايع… [pause] بدون مصادر، وما يدري من وين يبدأ.
+[SFX] quiet bedroom at night, phone notification pings, soft scrolling swipes, faint air conditioner hum
+
+=== موقف ٤ — «أنا بجيب ١٠٠» (0:48–1:02) ===
+Diff: [excited, determined] ديفا! أنا بجيب مية، إن شاء الله!
+Diva: [warm, smiling] يلا، بسم الله… [pause] توكّل على الله، وأنا أول داعمينك.
+Diff: [happy] وعد؟
+Diva: [laughs softly] وعد.
+[SFX] door opening quickly, footsteps, warm quiet room, a soft fist bump at the end
+
+=== موقف ٥ — أول يوم (1:02–1:14) ===
+Diff: [very excited] أول يوم! [laughs] والله إنها سهلة… بكرة نكمل!
+[SFX] laptop click, fast pen writing on paper, page turns, a small timer beep, upbeat desk ambience
+
+=== موقف ٦ — التعب والتسويف (1:14–1:26) ===
+Diff: [tired] [yawns] بس… خمس دقايق…
+Narrator: [calm] بس الحماس… [pause] لحاله ما يكفي.
+[SFX] slow clock ticking, a long yawn, phone sliding off a desk, sleepy room tone
+
+=== موقف ٧ — الصديق المحبِط (1:26–1:42) ===
+Diff: [excited] تدري؟ أنا بجيب مية بالقدرات!
+Saud: [laughs, dismissive] ههه… [pause] مستحيل تجيبها. ولا أحد عندنا جابها.
+Diff: [angry, serious] [pause] والله… لأرد عليهم كلهم، وأجيب مية.
+[SFX] busy school corridor, students chatting, lockers, school bell in the distance
+
+=== موقف ٨ — التسويف (مونتاج) (1:42–1:58) ===
+Sultan: [excited] ديف! جولة وحدة بس!
+Diff: [lazy] يلا… وحدة بس.
+Narrator: [slow, heavy] يوم… [pause] أسبوع… [long pause] شهر.
+[SFX] fast montage: phone scrolling swipes, game controller button mashing, video game bleeps, clock ticking faster and faster, calendar pages flipping
+
+=== موقف ٩ — نصايح ديفا… ثم فقدت الثقة (1:58–2:12) ===
+Diva: [concerned] ديف، ما ينفع كذا.
+Diva: [firmer] ديف… الوقت يمشي.
+Diff: [lazy] بكرة… بكرة والله.
+Diva: [sighs, disappointed] [sighs] خلاص… مثل ما تبي.
+[SFX] soft knocks on a door, kitchen ambience, video game sounds in the background, a door closing gently
+
+=== موقف ١٠ — الصدمة بعد شهور (2:12–2:22) ===
+Diff: [shocked, quiet] شهور… [pause] وما سويت ولا شي؟
+[SFX] slow page flipping through an empty notebook, a low heartbeat, silence
+
+=== موقف ١١ — «إنت تجيب ١٠٠؟!» (2:22–2:42) ===
+Diff: [hopeful] أنا بجيب مية!
+Dana: [bursts out laughing] [laughs] إنت؟! إنت تجيب مية؟!
+Diva: [gentle but honest] ديف… [pause] حنا نحبك وندعمك فعلاً، وندعم طموحك. [pause] بس إنت مستحيل تجيب مية وإنت بهالشكل… وما تذاكر أي شي.
+[SFX] living room ambience, girls laughing, then an awkward silence with a faint heartbeat
+
+=== موقف ١٢ — القرار (2:42–2:56) ===
+Diff: [angry, then determined] خلاص. [pause] من اليوم… غير.
+[SFX] drawer slamming shut, marker squeaking on a whiteboard, determined breathing, night room tone
+
+=== موقف ١٣ — أول يومين (2:56–3:10) ===
+Narrator: [warm, hinting] يوم… [pause] ويومين. [pause] بس السؤال… [whispers] بيكمّل؟
+[SFX] alarm clock beeping at dawn, distant call to prayer, pen ticking checkmarks, birds at sunrise
+
+=== موقف — — الخاتمة (3:10–3:18) ===
+Narrator: [warm] يتبع… [pause] وإنت… وين وصلت؟ إذا إنت مثل ديف، راسلنا.
+[SFX] soft cinematic logo sting with a warm shimmer
