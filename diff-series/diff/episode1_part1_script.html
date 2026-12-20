@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديف | Diff — الحلقة ١ «بجيب ١٠٠» · البارت الأول</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e0d0b; --panel:#17150f; --panel2:#1e1b14; --line:#2c271c;
+    --gold:#d8b25a; --gold2:#f3d78e; --text:#efe9dc; --muted:#a59c88;
+    --diff:#d8b25a; --diva:#c9708a; --dana:#7fb3d5; --father:#9fb67a;
+    --saud:#e08b5a; --nar:#b9aee0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Tajawal,system-ui,sans-serif;line-height:1.75;font-size:17px}
+  .wrap{max-width:900px;margin:0 auto;padding:32px 20px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:28px}
+  .brand{color:var(--gold);font-weight:800;letter-spacing:.5px;font-size:15px}
+  h1{font-size:34px;margin:6px 0 4px;font-weight:800}
+  h1 span{color:var(--gold)}
+  .sub{color:var(--muted);font-size:15px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px;color:var(--muted)}
+  .chip b{color:var(--text);font-weight:700}
+  h2{font-size:22px;margin:40px 0 14px;color:var(--gold2)}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+  th{background:var(--panel2);color:var(--muted);font-weight:500}
+  tr:last-child td{border-bottom:0}
+  .who{font-weight:800}
+  .new{color:var(--gold);font-size:13px}
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+  button{font-family:inherit;font-size:14px;cursor:pointer;border-radius:8px;border:1px solid var(--gold);background:transparent;color:var(--gold);padding:6px 14px}
+  button:hover{background:var(--gold);color:#111}
+  button.done{background:var(--gold);color:#111}
+  .scene{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0}
+  .scene-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .scene h3{margin:0;font-size:20px}
+  .scene h3 .n{color:var(--gold);margin-left:8px}
+  .time{color:var(--muted);font-size:14px;direction:ltr;unicode-bidi:isolate}
+  .visual{color:#cfc6b3;margin:10px 0 12px;padding-right:12px;border-right:3px solid var(--line)}
+  .visual b{color:var(--muted);font-weight:500}
+  .sfx{color:var(--muted);font-size:14px;margin:-4px 0 10px}
+  .lines{margin:0;padding:0;list-style:none}
+  .lines li{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:7px 0;border-top:1px dashed var(--line)}
+  .lines li:first-child{border-top:0}
+  .spk{font-weight:800;font-size:15px;padding-top:2px}
+  .say{font-size:18px}
+  .tag{display:inline-block;direction:ltr;font-size:12px;color:var(--muted);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:2px}
+  .note{color:var(--muted);font-style:italic;font-size:15px;margin-top:8px}
+  .scene-foot{display:flex;justify-content:flex-start;margin-top:12px}
+  .c-diff{color:var(--diff)} .c-diva{color:var(--diva)} .c-dana{color:var(--dana)}
+  .c-father{color:var(--father)} .c-saud{color:var(--saud)} .c-nar{color:var(--nar)}
+  .act{margin:34px 0 6px;color:var(--muted);font-size:14px;letter-spacing:1px}
+  .act b{color:var(--gold)}
+  .end{text-align:center;margin:40px 0 0;color:var(--gold);font-weight:800;font-size:22px}
+  pre{white-space:pre-wrap;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px;font-family:inherit;font-size:15px;margin:10px 0 0;display:none}
+  .show pre{display:block}
+  footer{margin-top:50px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+  @media print{
+    body{background:#fff;color:#111}
+    .scene,table{background:#fff;border-color:#ccc}
+    .toolbar,.scene-foot{display:none}
+    h2,.brand,h1 span,.scene h3 .n{color:#8a6a1f}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand"><bdi dir=ltr>different+</bdi> · مسلسل ديف</div>
+  <h1>الحلقة ١ «<span>بجيب ١٠٠</span>» — البارت الأول</h1>
+  <div class="sub">سيناريو كامل بالمواقف، والحوار جاهز لـ ElevenLabs v3 (Text to Dialogue)</div>
+  <div class="meta">
+    <span class="chip">المقاس <b>عمودي 9:16</b></span>
+    <span class="chip">المدة <b>≈ 3:06</b></span>
+    <span class="chip">المواقف <b>13</b></span>
+    <span class="chip">اللهجة <b>سعودية</b></span>
+  </div>
+</header>
+
+<h2>الشخصيات</h2>
+<table>
+  <tr><th>الشخصية</th><th>الوصف</th><th>الشكل</th></tr>
+  <tr><td class="who c-diff">ديف</td><td>ثاني ثانوي، طموحه عالي، بس متشتت وضايع وما عنده مصادر</td><td>تي شيرت / هودي <bdi dir=ltr>different+</bdi> أسود وذهبي</td></tr>
+  <tr><td class="who c-diva">ديفا</td><td>الأخت الكبيرة، دكتورة تخرجت توها، أول الداعمين</td><td>هودي <bdi dir=ltr>different+</bdi> عنابي، حجاب بيج</td></tr>
+  <tr><td class="who c-dana">دانة</td><td>أخته، تدرس طب</td><td>موجودة</td></tr>
+  <tr><td class="who c-father">الأب</td><td>قائد عسكري، هادي وحازم</td><td><span class="new">تصميم جديد</span></td></tr>
+  <tr><td class="who">الأم</td><td>دكتورة، حنونة</td><td><span class="new">تصميم جديد</span></td></tr>
+  <tr><td class="who">سلطان ولولو</td><td>أخ وأخت أصغر (يكملون الإخوان الأربعة)</td><td><span class="new">تصميم جديد</span></td></tr>
+  <tr><td class="who c-saud">سعود</td><td>صديق المدرسة اللي يحبطه</td><td><span class="new">تصميم جديد</span></td></tr>
+  <tr><td class="who c-nar">الراوي</td><td>صوت هادي يحكي القصة</td><td>—</td></tr>
+</table>
+
+<div class="toolbar">
+  <button onclick="copyAll(this)">نسخ الحوار كامل لـ ElevenLabs</button>
+  <button onclick="toggleAll()">إظهار / إخفاء نص ElevenLabs لكل موقف</button>
+  <button onclick="window.print()">طباعة / PDF</button>
+</div>
+
+<div id="scenes"></div>
+
+<div class="end">— يتبع —</div>
+
+<footer>
+  ملاحظة: الأرقام مكتوبة «مية» في نص الصوت عشان تنطق صح، وتنكتب «١٠٠» في الترجمة على الشاشة.
+  الكلمات بين الأقواس المربعة مثل <span class="tag">[excited]</span> تعليمات أداء لـ ElevenLabs v3، ما تنقرأ.
+</footer>
+</div>
+
+<script>
+const SPK = {
+  diff:{ar:"ديف",en:"Diff",c:"c-diff"},
+  diva:{ar:"ديفا",en:"Diva",c:"c-diva"},
+  dana:{ar:"دانة",en:"Dana",c:"c-dana"},
+  father:{ar:"الأب",en:"Father",c:"c-father"},
+  saud:{ar:"سعود",en:"Saud",c:"c-saud"},
+  nar:{ar:"الراوي",en:"Narrator",c:"c-nar"}
+};
+
+const SCENES = [
+ {act:"البداية: الحلم"},
+ {t:"الكورة", time:"0:00–0:14", d:14,
+  v:"ملعب حارة رملي وقت العصر. ديف بتي شيرت <bdi dir=ltr>different+</bdi> يراوغ ويسدد، والكورة تدخل بين حجرين. يركض للكاميرا ويحتفل.",
+  sfx:"صراخ عيال، ضربة كورة، خطوات على الرمل",
+  l:[["nar","calm","هذا ديف… ثاني ثانوي. وعنده حلم واحد بس."],["diff","shouting","قوووول!"]]},
+ {t:"العشا مع العائلة", time:"0:14–0:30", d:16,
+  v:"سفرة عشا. الأب بالبدلة العسكرية على رأس السفرة، والأم ومعطفها الأبيض على الكرسي، وحولهم ديفا ودانة وسلطان ولولو. ديف واقف بحماس.",
+  sfx:"صحون وملاعق، ضحك خفيف",
+  l:[["diff","excited","يبه! يمه! أنا هالسنة… بجيب مية بالقدرات!"],["father","calm","الكلام سهل يا ديف… نبي نشوف فعل."],["nar","","بس المشكلة… ولا أحد حوله يعرف وش القدرات أصلاً. لا بالبيت، ولا بالمدرسة."]]},
+ {t:"صدمة التيك توك", time:"0:30–0:42", d:12,
+  v:"غرفة ديف بالليل وضوء الجوال على وجهه. تمر فيديوهات: «قفلت ٣ شهور وجبت ١٠٠»، «جدولي للقدرات».",
+  sfx:"صوت سكرول، موسيقى تيك توك خفيفة",
+  l:[["diff","whispers","مية؟! كيييف؟… كيف أحد يسويها؟"],["nar","","ضايع… بدون مصادر، وما يدري من وين يبدأ."]]},
+ {t:"«أنا بجيب ١٠٠»", time:"0:42–0:56", d:14,
+  v:"غرفة ديفا، وشهادة التخرج على الجدار. هي بهودي <bdi dir=ltr>different+</bdi>، وديف يدخل بحماس.",
+  sfx:"باب ينفتح",
+  l:[["diff","excited","ديفا! أنا بجيب مية، إن شاء الله!"],["diva","","يلا، بسم الله… توكّل على الله، وأنا أول داعمينك."]]},
+ {act:"الرحلة: الحماس ثم التسويف"},
+ {t:"أول يوم", time:"0:56–1:08", d:12,
+  v:"ديف يضغط «اشتراك» على اللابتوب. دفتر جديد وأقلام فسفوري وتايمر، يكتب بسرعة ويحتفل بكل سؤال يحله.",
+  sfx:"نقرة ماوس، قلم على ورق، تيك تيك التايمر",
+  l:[["diff","excited","أول يوم! والله إنها سهلة… بكرة نكمل!"]]},
+ {t:"التعب والتسويف", time:"1:08–1:20", d:12,
+  v:"نفس المكتب بعد كم يوم. يتثاوب وراسه على الكتاب، ويمد يده للجوال.",
+  sfx:"تثاؤب، إشعار جوال",
+  l:[["diff","sighs","بس خمس دقايق…"],["nar","","بس الحماس… لحاله ما يكفي."]]},
+ {t:"الصديق المحبِط", time:"1:20–1:36", d:16,
+  v:"ممر المدرسة. ديف يكلم سعود بحماس، وسعود يضحك ويرجع لجواله. ديف يشد قبضته.",
+  sfx:"زحمة ممر، جرس مدرسة بعيد",
+  l:[["diff","excited","تدري؟ أنا بجيب مية بالقدرات!"],["saud","laughs","مستحيل تجيبها. ولا أحد عندنا جابها."],["diff","angry","والله… لأرد عليهم كلهم، وأجيب مية."]]},
+ {t:"التسويف (مونتاج)", time:"1:36–1:52", d:16,
+  v:"لقطات سريعة: سكرولنق بالسرير، كورة بالحارة، بلايستيشن مع سلطان، الساعة تلف، وأوراق التقويم تطير.",
+  sfx:"موسيقى مونتاج، تكتكة ساعة",
+  l:[["nar","slowly","يوم… أسبوع… شهر."]]},
+ {t:"نصايح ديفا… ثم فقدت الثقة", time:"1:52–2:06", d:14,
+  v:"ثلاث لحظات سريعة: ديفا عند باب غرفته، وبالمطبخ، وعند الكنب وهو يلعب. آخرها تتنهد وتسكّر الباب بهدوء.",
+  sfx:"باب يتسكر بهدوء",
+  l:[["diva","","ديف، ما ينفع كذا."],["diva","","ديف… الوقت يمشي."],["diff","casual","بكرة… بكرة والله."],["diva","sighs","خلاص… مثل ما تبي."]]},
+ {t:"الصدمة بعد شهور", time:"2:06–2:16", d:10,
+  v:"ديف يفتح الدفتر: صفحتين بس، والباقي فاضي. والتقويم يقول إن الشهور راحت.",
+  sfx:"صفحات تتقلب، سكوت",
+  l:[["diff","sad","شهور… وما سويت ولا شي؟"]]},
+ {act:"النقطة الفاصلة: القرار"},
+ {t:"«إنت تجيب ١٠٠؟!»", time:"2:16–2:36", d:20,
+  v:"ديفا ودانة على الكنب يسولفون، وكتب الطب حول دانة. ديف يوقف قدامهم.",
+  sfx:"ضحك",
+  l:[["diff","excited","أنا بجيب مية!"],["dana","laughs","إنت؟! إنت تجيب مية؟!"],["diva","","ديف… حنا نحبك وندعمك فعلاً، وندعم طموحك. بس إنت مستحيل تجيب مية وإنت بهالشكل… وما تذاكر أي شي."]],
+  note:"سكوت ثانيتين على وجه ديف."},
+ {t:"القرار", time:"2:36–2:52", d:16,
+  v:"غرفة ديف بالليل. يحط الجوال بالدرج، ويكتب جدول قوي على السبورة البيضاء (فجر، كمي، لفظي، مراجعة)، ويعلقه.",
+  sfx:"درج يتسكر، قلم سبورة",
+  l:[["diff","angry","خلاص. [pause] من اليوم… غير."]]},
+ {t:"أول يومين", time:"2:52–3:06", d:14,
+  v:"منبه الساعة ٥ الفجر، يقوم ويذاكر. علامة ✓ على «يوم ١» ثم ✓ على «يوم ٢»، ويبتسم. بعدها شعار <bdi dir=ltr>different+</bdi> و«يتبع».",
+  sfx:"منبه، موسيقى أمل",
+  l:[["nar","","يوم… ويومين. [pause] بس السؤال: بيكمّل؟"]]}
+];
+
+const root = document.getElementById("scenes");
+let n = 0;
+function elText(spk, tag, txt){ return SPK[spk].en + ": " + (tag ? "["+tag+"] " : "") + txt; }
+
+SCENES.forEach(s=>{
+  if(s.act){ const a=document.createElement("div"); a.className="act"; a.innerHTML="◆ <b>"+s.act+"</b>"; root.appendChild(a); return; }
+  n++;
+  const box=document.createElement("section"); box.className="scene";
+  const lines=s.l.map(([k,tag,txt])=>{
+    const shown = txt.replace(/\[pause\]\s*/g,"");
+    return `<li><span class="spk ${SPK[k].c}">${SPK[k].ar}</span><span class="say">${tag?`<span class="tag">${tag}</span>`:""}${shown}</span></li>`;
+  }).join("");
+  const el=s.l.map(([k,tag,txt])=>elText(k,tag,txt)).join("\n");
+  box.dataset.el=el;
+  box.innerHTML=`
+    <div class="scene-head"><h3><span class="n">موقف ${n}</span>${s.t}</h3><span class="time">${s.time} · ${s.d}s</span></div>
+    <div class="visual"><b>المشهد: </b>${s.v}</div>
+    <div class="sfx">🔊 ${s.sfx}</div>
+    <ul class="lines">${lines}</ul>
+    ${s.note?`<div class="note">${s.note}</div>`:""}
+    <pre>${el}</pre>
+    <div class="scene-foot"><button onclick="copyScene(this)">نسخ نص الموقف</button></div>`;
+  root.appendChild(box);
+});
+
+function flash(b,txt){const o=b.textContent;b.textContent=txt;b.classList.add("done");setTimeout(()=>{b.textContent=o;b.classList.remove("done")},1400);}
+function copyScene(b){navigator.clipboard.writeText(b.closest(".scene").dataset.el).then(()=>flash(b,"تم النسخ ✓"));}
+function copyAll(b){
+  const all=[...document.querySelectorAll(".scene")].map((s,i)=>"# موقف "+(i+1)+"\n"+s.dataset.el).join("\n\n");
+  navigator.clipboard.writeText(all).then(()=>flash(b,"تم نسخ الحوار كامل ✓"));
+}
+function toggleAll(){document.querySelectorAll(".scene").forEach(s=>s.classList.toggle("show"));}
+</script>
+</body>
+</html>
