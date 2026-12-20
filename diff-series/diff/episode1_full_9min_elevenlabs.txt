@@ -1,0 +1,134 @@
+ديف | Diff — الحلقة ١ «بجيب مية» — النسخة الكاملة 9:00 (يوتيوب) — سكربت ElevenLabs v3 (Text to Dialogue)
+
+الصيغة: المتكلم: [النبرة] النص — كل ملف صوت = موقف واحد (اسم الملف = رقم الموقف).
+
+######## الجزء ١ — الحلم (0:00–2:00) ########
+=== 1.1 — افتتاحية من المستقبل (0:00–0:16) ===
+Diff: [whispering, intense] قالوا مستحيل…
+Dana: [laughs, echoing] [laughs] إنت؟! تجيب مية؟!
+Diff: [quiet, determined] طيب… [pause] بنشوف.
+Narrator: [calm, cinematic] بس عشان تفهم القصة… [pause] خلنا نرجع ست شهور لورا.
+[SFX] low drone, distant echoing laugh, heartbeat, anime title sting with whoosh and impact
+
+=== 1.2 — الكورة (0:16–0:40) ===
+Narrator: [warm] هذا ديف… [pause] ثاني ثانوي. يحب الكورة، ويكره يخسر… [pause] وعنده حلم واحد بس.
+Sultan: [shouting] ديف! سدّدها!
+Diff: [shouting, excited] قووووول! [laughs]
+Diff: [playful, to camera] تذكّروا هالوجه… هذا وجه واحد بيجيب مية.
+[SFX] kids playing street football on sand at sunset, ball kicks, shouting, light wind, Arabic neighborhood ambience
+
+=== 1.3 — العشا مع العائلة (0:40–1:22) ===
+Mother: [warm] يلا يا عيال… العشا برد.
+Father: [calm] سمّوا بالله.
+Diff: [excited] يبه! يمه! عندي خبر!
+Lulu: [excited, curious] بتعزمنا على بيتزا؟
+Diff: [proud] أكبر! [short pause] أنا هالسنة… بجيب مية بالقدرات!
+Sultan: [confused] قدرات؟ هذي لعبة جديدة؟
+Dana: [teasing] ما شاء الله… الحماس واصل السقف.
+Father: [calm, firm] الكلام سهل يا ديف… [pause] نبي نشوف فعل.
+Mother: [gently] الله يوفقك يا قلبي.
+Narrator: [thoughtful] بس المشكلة… [pause] أبوه قائد عسكري، وأمه دكتورة… وكل واحد له طريقه. [pause] ولا أحد حوله يعرف وش القدرات أصلاً. لا بالبيت… ولا بالمدرسة.
+[SFX] family dinner, plates and cutlery clinking, warm indoor room tone, family chatter, kids giggling
+
+=== 1.4 — صدمة التيك توك (1:22–2:00) ===
+Creator: [upbeat, fast] قفلت ثلاث شهور… وجبت مية! وهذا جدولي كامل، احفظوه!
+Diff: [shocked, whispering] مية؟! [pause] كيييف؟… كيف أحد يسويها؟
+Diff: [confused] كمي… لفظي… تناظر لفظي؟! [pause] وش هذا؟!
+Narrator: [soft] ضايع… [pause] بدون مصادر، وما يدري من وين يبدأ.
+Diff: [quiet, hopeful] ما عندي إلا واحد يفهم…
+[SFX] quiet bedroom at night, phone notification pings, scrolling swipes, faint air conditioner hum, suspense sting at the end
+
+######## الجزء ٢ — الوعد (2:00–4:00) ########
+=== 2.1 — تذكير سريع (2:00–2:06) ===
+Narrator: [calm] ديف قرر… وبيجيب مية. [pause] بس هل يدري وش ينتظره؟
+[SFX] fast rewind whoosh
+
+=== 2.2 — «أنا بجيب ١٠٠» (2:06–2:45) ===
+Diff: [excited, determined] ديفا! أنا بجيب مية، إن شاء الله!
+Diva: [warm, smiling] يلا، بسم الله… [pause] توكّل على الله، وأنا أول داعمينك.
+Diff: [unsure] بس… من وين أبدأ؟
+Diva: [confident] أول شي تأسيس، بعدين حل، بعدين مراجعة. [pause] وأنا لما كنت بعمرك… هذا اللي فرق معي.
+Diff: [curious] ديفرنت بلس؟
+Diva: [smiling] جرّب… وبتعرف.
+Diff: [happy] وعد؟
+Diva: [laughs softly] وعد.
+[SFX] door opening quickly, footsteps, warm quiet room, a soft fist bump with a sparkle
+
+=== 2.3 — أول يوم (2:45–3:20) ===
+Narrator: [upbeat] اشترك… جاب دفتر جديد، وأقلام بكل الألوان… [pause] وتايمر.
+Diff: [excited] سؤال واحد… صح! [pause] سؤالين… صح!
+Diff: [very excited] أول يوم! [laughs] والله إنها سهلة… بكرة نكمل!
+[SFX] laptop click, fast pen writing, page turns, timer beep, success chimes, upbeat beat
+
+=== 2.4 — التعب والتسويف (3:20–4:00) ===
+Narrator: [calm] اليوم الثاني… حماس. [pause] الثالث… أقل.
+Diff: [tired] [yawns] بس… خمس دقايق…
+Narrator: [dry, slightly amused] والخمس دقايق… [pause] صارت ساعة.
+Narrator: [calm, serious] بس الحماس… لحاله ما يكفي. [pause] وبكرة بالمدرسة… بيسمع كلمة ما نساها.
+[SFX] slow clock ticking, long yawn, phone vibrations, reels audio murmuring, sleepy room tone
+
+######## الجزء ٣ — مستحيل (4:00–6:00) ########
+=== 3.1 — تذكير سريع (4:00–4:05) ===
+Narrator: [calm] الحماس بدأ يطفى… [pause] وبعدها، جا سعود.
+[SFX] rewind whoosh
+
+=== 3.2 — الصديق المحبِط (4:05–4:45) ===
+Diff: [excited] تدري؟ أنا بجيب مية بالقدرات!
+Saud: [laughs, dismissive] ههه… [pause] مستحيل تجيبها. ولا أحد عندنا جابها.
+Saud: [mocking] ولد خالي جاب سبعين… وطار من الفرحة.
+Diff: [serious] أنا غير.
+Saud: [sarcastic] إيه إيه… [pause] كلنا قلناها.
+Diff: [angry, serious] [pause] والله… لأرد عليهم كلهم، وأجيب مية.
+[SFX] busy school corridor, students chatting, school bell, record scratch, low tense drone
+
+=== 3.3 — التسويف (مونتاج كوميدي) (4:45–5:20) ===
+Diff: [casual] بكرة.
+Diff: [lazy] بكرة إن شاء الله.
+Sultan: [excited] ديف! جولة وحدة بس!
+Diff: [lazy] يلا… وحدة بس.
+Sultan: [teasing] ديف… [pause] صارت عشر جولات.
+Narrator: [slow, heavy] يوم… [pause] أسبوع… [long pause] شهر.
+[SFX] fast montage: scrolling swipes, controller button mashing, game bleeps, clock ticking faster, calendar pages flipping
+
+=== 3.4 — نصايح ديفا… ثم فقدت الثقة (5:20–6:00) ===
+Diva: [concerned] ديف، ما ينفع كذا.
+Diva: [firmer] ديف… الوقت يمشي.
+Diff: [lazy] بكرة… بكرة والله.
+Diva: [sighs, disappointed] [sighs] خلاص… مثل ما تبي.
+Narrator: [sad] وديفا… [pause] بدت تفقد ثقتها فيه.
+[SFX] soft knocks, kitchen ambience, game sounds in background, a door closing gently, silence
+
+######## الجزء ٤ — الصدمة (6:00–8:00) ########
+=== 4.1 — تذكير سريع (6:00–6:05) ===
+Narrator: [calm] مرّت الشهور… [pause] وديف ما انتبه.
+[SFX] rewind whoosh
+
+=== 4.2 — الدفتر الفاضي (6:05–6:30) ===
+Diff: [shocked, quiet] شهور… [pause] وما سويت ولا شي؟
+Narrator: [heavy] صفحتين… [pause] بس صفحتين.
+[SFX] slow page flipping through an empty notebook, low heartbeat, silence
+
+=== 4.3 — «إنت تجيب ١٠٠؟!» (6:30–7:15) ===
+Diff: [hopeful] أنا بجيب مية!
+Dana: [bursts out laughing] [laughs] إنت؟! إنت تجيب مية؟!
+Diva: [gentle but honest] ديف… [pause] حنا نحبك وندعمك فعلاً، وندعم طموحك. [pause] بس إنت مستحيل تجيب مية وإنت بهالشكل… وما تذاكر أي شي.
+Diff: [hurt, quiet] [long pause] …طيب.
+Dana: [guilty, softly] ديفا… [pause] زودناها؟
+Diva: [quiet] يمكن… [pause] هذا اللي يحتاجه.
+[SFX] living room ambience, girls laughing, then awkward silence with a faint heartbeat
+
+=== 4.4 — القرار (7:15–8:00) ===
+Diff: [angry, then determined] خلاص. [pause] من اليوم… غير.
+Narrator: [deep, inspiring] أحياناً… [pause] أقوى دافع، كلمة توجعك.
+[SFX] drawer slamming shut, marker squeaking on whiteboard, rising epic music, alarm clock being set
+
+######## الجزء ٥ — يوم… ويومين (8:00–9:00) ########
+=== 5.1 — أول يومين (8:00–8:35) ===
+Diff: [soft, proud] يوم واحد… [pause] ويومين.
+Narrator: [warm, hinting] يوم… [pause] ويومين. [pause] بس السؤال… [whispers] بيكمّل؟
+[SFX] alarm clock at dawn, distant call to prayer, pen ticking checkmarks, birds at sunrise, hopeful build
+
+=== 5.2 — الخاتمة والدعوة (8:35–9:00) ===
+Narrator: [warm, inviting] إذا إنت مثل ديف… وتبي تبدأ صح، [pause] ديفرنت بلس معك من التأسيس… لين المية.
+Narrator: [warm] اكتب لنا بالتعليقات: لو كنت مكان ديف… كنت بتكمل؟ [pause] والبارت الثاني… قريب.
+[SFX] warm cinematic logo sting with shimmer
