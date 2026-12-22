@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');const fs=require('fs');const tl=JSON.parse(fs.readFileSync(__dirname+'/tl.json'));
+const dir=process.argv[2],only=process.argv[3]?process.argv[3].split(',').map(Number):null;fs.mkdirSync(dir,{recursive:true});
+(async()=>{const b=await chromium.launch();const L=only?only.map(t=>Math.round(t*24)):[...Array(tl.total).keys()];const W=only?1:4;
+await Promise.all([...Array(W)].map(async(_,w)=>{const p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+__dirname+'/ov.html');await p.evaluate(x=>init(x),tl);await p.evaluate(()=>document.fonts.load('900 40px Alexandria','ديف').then(()=>document.fonts.load('800 40px Alexandria','ديف')).then(()=>document.fonts.load('800 40px Tajawal','ديف')).then(()=>document.fonts.ready));await p.evaluate(()=>render(5));await p.waitForTimeout(600);await p.evaluate(()=>render(81));await p.waitForTimeout(500);
+for(let i=w;i<L.length;i+=W){await p.evaluate(t=>render(t),(L[i]+.01)/24);await p.screenshot({path:`${dir}/${String(L[i]).padStart(4,'0')}.png`,omitBackground:true})}}));await b.close()})();
